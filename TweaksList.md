@@ -1,5 +1,3 @@
-# Tweaks List
-
 All the config options are accessible from the in-game config menu. You can get to it from the main menu, clicking in the "Mods" button, then selecting the "Hard Mode Tweaks" from the list and clicking the "Configure" button.
 
 ## Day/Night Cycle
