@@ -45,3 +45,5 @@ Other tweaks.
 
 #### Config options
 * Other > Tweak animal AI: Makes it so that animal mobs run away, in stead of randomly, when being attacked.
+* Other > Prevent boat breaking: Prevents boats from breaking when hitting walls.
+* Other > Non-solid leaves: Makes leaves blocks pass non-solid (like vines).
