@@ -28,6 +28,7 @@ This section allows you to define [game rules](http://minecraft.gamepedia.com/Co
 
 #### Config options
 * Game Rules > Enable Game Rules: Enables the application of the game rules.
+* The rest of the options are generated dynamically from the available game rules.
 
 ## Mobs
 
@@ -39,8 +40,6 @@ Tweaks for hostile mobs.
 * Mobs > Spiders apply slowness: Makes it so that when spiders hit an entity, they apply a slowness debuff.
 * Mobs > Replace cave spider's poison: Makes it so that caves spiders apply a weakness debuff in stead of poison. This stacks with the slowness of the previous config.
 * Mobs > Zombie knockback resistance: The value for zombies' [knockback resistance](http://minecraft.gamepedia.com/Attribute#Attributes), use values between 0.0 and 1.0. Set to 0.0 to disable.
-
-* The rest of the options are generated dynamically from the available game rules.
 
 ## Sleep
 
