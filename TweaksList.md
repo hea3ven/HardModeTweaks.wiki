@@ -22,22 +22,33 @@ These tweaks makes it so you heal when eating food. You can check the value (Foo
 * Healing Food > Heal offset: Value for the healing formula.
 * Healing Food > Heal multiplier: Value for the healing formula.
 
-## Mobs
-
-Tweaks for hostile mobs.
-
-#### Config options
-* Mobs > Enable the mobs tweaks: Enables all the tweaks to mobs.
-* Mobs > Spiders apply slowness: Makes it so that when spiders hit an entity, they apply a slowness debuff.
-* Mobs > Replace cave spider's poison: Makes it so that caves spiders apply a weakness debuff in stead of poison. This stacks with the slowness of the previous config.
-
 ## Game Rules
 
 This section allows you to define [game rules](http://minecraft.gamepedia.com/Commands#gamerule) that get automatically applied to all worlds. The rules get applied when the server start, for multiplayer, or when the world loads, for single player.
 
 #### Config options
 * Game Rules > Enable Game Rules: Enables the application of the game rules.
+
+## Mobs
+
+Tweaks for hostile mobs.
+
+#### Config options
+* Mobs > Creeper spawn tweak: Make it so that creepers only spawn on blocks without direct sky access.
+* Mobs > Enable the mobs tweaks: Enables all the tweaks to mobs.
+* Mobs > Spiders apply slowness: Makes it so that when spiders hit an entity, they apply a slowness debuff.
+* Mobs > Replace cave spider's poison: Makes it so that caves spiders apply a weakness debuff in stead of poison. This stacks with the slowness of the previous config.
+* Mobs > Zombie knockback resistance: The value for zombies' [knockback resistance](http://minecraft.gamepedia.com/Attribute#Attributes), use values between 0.0 and 1.0. Set to 0.0 to disable.
+
 * The rest of the options are generated dynamically from the available game rules.
+
+## Sleep
+
+Tweaks for the sleep mechanic.
+
+#### Config options
+* Sleep > Enable sleep tweaks: Enables all the tweaks to sleeping.
+* Sleep > Prevention timeout: The number of days that must pass after placing a bed before it can be used.
 
 ## Other
 
