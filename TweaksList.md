@@ -21,6 +21,7 @@ These tweaks makes it so you heal when eating food. You can check the value (Foo
 * Healing Food > Required value: The minium required value for a food to do any healing at all. This allows you to prevent healing from low value foods, like the melon.
 * Healing Food > Heal offset: Value for the healing formula.
 * Healing Food > Heal multiplier: Value for the healing formula.
+* Healing Food > Food values tweaks: Modifications to food's value and saturation. Remove all entries to leave as default vanilla values.
 
 ## Game Rules
 
@@ -48,6 +49,14 @@ Tweaks for the sleep mechanic.
 #### Config options
 * Sleep > Enable sleep tweaks: Enables all the tweaks to sleeping.
 * Sleep > Prevention timeout: The number of days that must pass after placing a bed before it can be used.
+
+## World
+
+Tweaks to the world.
+
+#### Config options
+* World > Enable world tweaks: Enables all the tweaks to the world.
+* World > Max break speed: The maximum break speed allowed. For reference, the break speed of a diamond pickaxe is 8, and with efficiency V it's speed is 34.
 
 ## Other
 
